@@ -20,4 +20,4 @@
 
 [OK JLPT](https://okjlpt.com/zh-Hans)：中文界面的 JLPT 练习网站（也有繁中、英文），收 N5–N1 按年份整理的 104 套练习题，带音频和解析，交卷后自动估分；也有单词、语法、助词和动词变形练习，还有不用登录的[估分计算器](https://okjlpt.com/zh-Hans/tools/score)。N5、N4 全部免费，N3–N1 各一套免费，其余需要购买通行证。
 
-[Lingo Arena](https://lingo-arena.com): AI language-learning app for Japanese (JLPT N5–N1), also English and French (CEFR A1–C2). Vocabulary and grammar practice matched to the learner's level, with a knowledge-point explanation for every question; covers listening, speaking, reading and writing (spoken answers are transcribed automatically with instant feedback), plus real-time AI conversation by typing or hands-free voice, with corrections and short explanations. Available on the web, iOS and Android.
+[Lingo Arena](https://lingo-arena.com)：AI 语言学习应用，支持日语（JLPT N5–N1），也支持英语和法语（CEFR A1–C2）。按学习者水平匹配词汇和语法练习，每道题都附有知识点讲解；涵盖听、说、读、写练习（口语回答会自动转成文字并即时反馈），还可以通过打字或免提语音与 AI 实时对话，对话中会给出纠正和简短解释。网页、iOS、Android 均可用。
