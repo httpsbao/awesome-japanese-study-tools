@@ -19,3 +19,5 @@
 [言の葉 - JLPT 单词、语法与阅读](https://japaneseskills.com/)：中文界面的 JLPT 学习网站（也有繁中、英文、韩文），收 9,040 个单词、828 条语法和 802 个阅读短句，可按 N5–N1 筛选，从五十音学起，可标记进度。入门和 N5 免费，N4 以上需要订阅。
 
 [OK JLPT](https://okjlpt.com/zh-Hans)：中文界面的 JLPT 练习网站（也有繁中、英文），收 N5–N1 按年份整理的 104 套练习题，带音频和解析，交卷后自动估分；也有单词、语法、助词和动词变形练习，还有不用登录的[估分计算器](https://okjlpt.com/zh-Hans/tools/score)。N5、N4 全部免费，N3–N1 各一套免费，其余需要购买通行证。
+
+[Lingo Arena](https://lingo-arena.com): AI language-learning app for Japanese (JLPT N5–N1), also English and French (CEFR A1–C2). Vocabulary and grammar practice matched to the learner's level, with a knowledge-point explanation for every question; covers listening, speaking, reading and writing (spoken answers are transcribed automatically with instant feedback), plus real-time AI conversation by typing or hands-free voice, with corrections and short explanations. Available on the web, iOS and Android.
